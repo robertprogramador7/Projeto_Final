@@ -20,37 +20,37 @@ public class Consulta {
 
     private LocalDateTime data;
 
-	public Long getId() {
-		return id;
-	}
+    // GETTERS E SETTERS
 
-	public void setId(Long id) {
-		this.id = id;
-	}
+    public Long getId() {
+        return id;
+    }
 
-	public Paciente getPaciente() {
-		return paciente;
-	}
+    public void setId(Long id) {
+        this.id = id;
+    }
 
-	public void setPaciente(Paciente paciente) {
-		this.paciente = paciente;
-	}
+    public Paciente getPaciente() {
+        return paciente;
+    }
 
-	public Psicologo getPsicologo() {
-		return psicologo;
-	}
+    public void setPaciente(Paciente paciente) {
+        this.paciente = paciente;
+    }
 
-	public void setPsicologo(Psicologo psicologo) {
-		this.psicologo = psicologo;
-	}
+    public Psicologo getPsicologo() {
+        return psicologo;
+    }
 
-	public LocalDateTime getData() {
-		return data;
-	}
+    public void setPsicologo(Psicologo psicologo) {
+        this.psicologo = psicologo;
+    }
 
-	public void setData(LocalDateTime data) {
-		this.data = data;
-	}
+    public LocalDateTime getData() {
+        return data;
+    }
 
-    
+    public void setData(LocalDateTime data) {
+        this.data = data;
+    }
 }

@@ -43,9 +43,8 @@ public class PacienteController {
             new PsicologiaResponse<>("Paciente encontrado!", paciente)
         );
     }
-
-    @PostMapping
-    public ResponseEntity<PsicologiaResponse<Paciente>> salvar(@RequestBody Paciente p) {
+ @PostMapping
+    public ResponseEntity<PsicologiaResponse<Paciente>> salvar(@RequestBody @Valid Paciente p) {
         Paciente salvo = service.salvar(p);
 
         return ResponseEntity.status(HttpStatus.CREATED)
